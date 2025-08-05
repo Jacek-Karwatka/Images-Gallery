@@ -1,11 +1,14 @@
-import "bootstrap/dist/css/bootstrap.min.css"
-import Header from "./components/Header";
+import { useState } from 'react';
+import 'bootstrap/dist/css/bootstrap.min.css';
+import Header from './components/Header';
+//import Search from './components/Search';
 
 
-function App() {
+const App = () => {
+
   return (
-    <div className="App">
-      <Header title="Images Gallery"></Header>
+    <div>
+      <Header title="Images Gallery"/>
     </div>
   );
 }
